@@ -223,4 +223,30 @@ Mastery OS is fully optimized for Vercel's Hobby tier.
 ```
 
 <!--TRACKER_START-->
+### Project snapshot
+
+**Total commits:** 40
+
+**Contributors:** Swayam Patel (27) · Jalisa Malik (13)
+
+**Languages:** TypeScript 99.4% · CSS 0.4% · JavaScript 0.2%
+
+**Live demo:** https://mastery-os-rho.vercel.app/
+
+### Latest commits
+
+| Commit | Message | Author | Date |
+|---|---|---|---|
+| [`a0c6ae4`](https://github.com/jalisa2106/mastery-os/commit/a0c6ae47950b18140c95ded379397433ad02db50) | ci: add README tracker | Jalisa Malik | 2026-12-27 |
+| [`bab0d71`](https://github.com/jalisa2106/mastery-os/commit/bab0d713befd9e61844be61199da589d92a2d043) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:18.069Z | jalisa2106 | 2026-08-02 |
+| [`6e7092e`](https://github.com/jalisa2106/mastery-os/commit/6e7092e3701f581c140588746ac946983d4ec471) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:15.146Z | jalisa2106 | 2026-08-02 |
+| [`7de663a`](https://github.com/jalisa2106/mastery-os/commit/7de663a5497a19b6ff3cc02cdebafacaa7356cf7) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:31.989Z | jalisa2106 | 2026-08-02 |
+| [`9e19847`](https://github.com/jalisa2106/mastery-os/commit/9e1984737edf86632297c36d0c370abdff78a355) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:16.305Z | jalisa2106 | 2026-08-02 |
+| [`395ee38`](https://github.com/jalisa2106/mastery-os/commit/395ee38270a419af086f701f353f0f39c3321902) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:15.517Z | jalisa2106 | 2026-08-02 |
+| [`6a7b80c`](https://github.com/jalisa2106/mastery-os/commit/6a7b80c2c31b63d5d6a661c0f4194ae50223fa4c) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:14.418Z | jalisa2106 | 2026-08-02 |
+| [`4f5f0ad`](https://github.com/jalisa2106/mastery-os/commit/4f5f0ad7bc5a5e01ac56362bede279237d84e183) | chore(data): update users/jalisa/profile.json — 2026-08-01T18:34:09.312Z | jalisa2106 | 2026-08-02 |
+| [`7d21ee0`](https://github.com/jalisa2106/mastery-os/commit/7d21ee050e22da1130a5a4b438980e75054075c1) | chore(data): update users/jalisa/progress.json — 2026-08-01T18:28:56.859 | jalisa2106 | 2026-08-01 |
+| [`fd6b50a`](https://github.com/jalisa2106/mastery-os/commit/fd6b50a5ceb2cd5035751da719aad351cfd6853c) | chore(data): update users/jalisa/progress.json — 2026-08-01T18:24:26.032 | jalisa2106 | 2026-08-01 |
+
+<sub>Tracker last ran: 27 Dec 2026, 04:29 PM IST</sub>
 <!--TRACKER_END-->
